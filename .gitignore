@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.onnx
+checkpoints/
+logs/
+datasets/raw_repos/
+datasets/IRT_Pavement/
+.DS_Store
